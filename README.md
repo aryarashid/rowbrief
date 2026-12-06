@@ -4,11 +4,11 @@
 
 **Make the next handoff clearer.** A local CSV workbench that explains a file's structure before you pass it on. Compare delimiters, find the physical source line behind a structural problem, and export a report without cell values.
 
-[Open the live tool](https://aryarashid.github.io/rowbrief/) · [Product gallery](https://aryarashid.github.io/rowbrief/marketplace/) · [Run locally](#run-locally) · [Contribution guide](./CONTRIBUTING.md)
+[Open the live tool](https://aryarashid.github.io/rowbrief/) · [Run locally](#run-locally) · [Contribution guide](./CONTRIBUTING.md)
 
-![RowBrief CSV workbench with a synthetic file, explicit parsing choices and structural findings.](./marketplace/images/01-cover.jpg)
+![RowBrief CSV workbench with explicit parsing choices and structural findings.](./docs/screenshots/workspace.png)
 
-Original MIT software by [Arya Rashid](https://github.com/aryarashid), built with AI assistance. No purchase, account, backend, API key or runtime dependency is required. All product examples and screenshots are synthetic.
+Original MIT software by [Arya Rashid](https://github.com/aryarashid). No purchase, account, backend, API key or runtime dependency is required.
 
 ## What it does
 
@@ -45,13 +45,13 @@ Portable examples are in [examples](./examples). Clean and deliberately malforme
 
 | Explicit delimiter choices | Exact source locations |
 | --- | --- |
-| [![Four delimiter interpretations beside the selected semicolon parsing.](./marketplace/images/02-dialects.jpg)](./marketplace/images/02-dialects.jpg) | [![Missing and extra fields with their physical source lines.](./marketplace/images/03-findings.jpg)](./marketplace/images/03-findings.jpg) |
+| [![Four delimiter interpretations beside the selected semicolon parsing.](./docs/screenshots/dialects.png)](./docs/screenshots/dialects.png) | [![Missing and extra fields with their physical source lines.](./docs/screenshots/findings.png)](./docs/screenshots/findings.png) |
 | **Reports without cell values** | **Quoted and multiline records** |
-| [![The handoff report showing parsing metadata and counts without original cell contents.](./marketplace/images/04-report.jpg)](./marketplace/images/04-report.jpg) | [![A parsed record preview preserving quoted commas and a multiline cell.](./marketplace/images/05-preview.jpg)](./marketplace/images/05-preview.jpg) |
+| [![The handoff report showing parsing metadata and counts without original cell contents.](./docs/screenshots/report.png)](./docs/screenshots/report.png) | [![A parsed record preview preserving quoted commas and a multiline cell.](./docs/screenshots/quoted.png)](./docs/screenshots/quoted.png) |
 
 ## Privacy and limits
 
-Files are read in this tab using browser APIs. The app makes no upload or analytics request and uses no local storage, cookies or service worker. Refresh or Clear removes the app's working copy; this is not a claim of secure memory erasure or protection from browser extensions, the operating system or someone viewing the screen. Downloaded reports remain on your device. Report counts and source locations can still be sensitive; review before sharing. A public host can receive ordinary page-request metadata.
+Files are processed locally in your browser tab with no uploads, analytics, cookies, or local storage.
 
 Imported files retain decoded original text, line endings and byte counts until you edit the textarea. Browsers normalize pasted or edited textarea newlines to LF; the source label explains when that interpretation is in use. The on-disk original is never modified. There is no cleaned-file or converted-file export.
 
@@ -61,12 +61,12 @@ Whitespace-only single-field records may be skipped explicitly. Delimiter-only r
 
 **Structure only:** no business-rule, data-type, formula-safety, automatic encoding-conversion or universal spreadsheet-compatibility certification. Values render as text and are never evaluated. A structurally consistent file can still contain incorrect or unsafe data for another application. There is no background saving, collaboration, repair engine or guaranteed offline cache. You can run the complete app locally without Internet access after obtaining it.
 
-Keyboard users can reach controls with Tab, activate with Enter/Space and scroll the preview region independently. Findings have descriptive source buttons and text states. The verification record describes mobile and keyboard checks; no independent assistive-technology audit is claimed.
+Keyboard users can reach controls with Tab, activate with Enter/Space and scroll the preview region independently. Findings have descriptive source buttons and text states.
 
 ## Development, support and license
 
-`npm run check` runs syntax checks and the focused Node test suite. See [architecture](./docs/architecture.md), [verification](./docs/verification.md), [demand evidence and alternatives](./docs/research.md) and [contributing](./CONTRIBUTING.md).
+`npm run check` runs syntax checks and the focused Node test suite. See [architecture](./docs/architecture.md) and [contributing](./CONTRIBUTING.md).
 
 [GitHub issues](https://github.com/aryarashid/rowbrief/issues) are the community support channel. Use synthetic reproductions and omit private files or logs. No maintenance agreement, response-time promise or paid support is included.
 
-Original code, examples, artwork and docs use [MIT](./LICENSE). Keep its copyright and permission notice with redistributed copies. [Third-party notices](./THIRD_PARTY_NOTICES.md) document external prerequisites and system fonts; no parser, font or npm dependency is bundled. Any marketplace listing is a separate publication surface. No marketplace purchase is required for this repository or live tool.
+Original code, examples, artwork and docs use [MIT](./LICENSE). Keep its copyright and permission notice with redistributed copies. [Third-party notices](./THIRD_PARTY_NOTICES.md) document external prerequisites and system fonts; no parser, font or npm dependency is bundled.
